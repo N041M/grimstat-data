@@ -3,14 +3,14 @@
   "version": 1,
   "systems": {
     "wh40k-10e": {
-      "id": "snap_6d7e506beb9c",
-      "createdAt": "2026-11-01T11:56:40.004Z",
+      "id": "snap_a6f99e008910",
+      "createdAt": "2026-11-23T16:16:04.017Z",
       "path": "wh40k-10e/snapshot.json",
       "bytes": 14064034
     },
     "wh40k-11e": {
-      "id": "snap_5eb05a52fca6",
-      "createdAt": "2026-11-20T14:11:27.170Z",
+      "id": "snap_6ddb04ddaf90",
+      "createdAt": "2026-11-23T16:14:45.567Z",
       "path": "wh40k-11e/snapshot.json",
       "bytes": 13035413
     }
